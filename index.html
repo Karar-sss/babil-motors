@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>معرض بابل موتورز | سيارات رياضية وتأجير - الحلة</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <header class="main-header">
+        <div class="container header-content">
+            <a href="index.html" class="logo">BABIL <span>MOTORS</span></a>
+            <button class="menu-toggle" id="menu-toggle" aria-label="فتح القائمة">☰</button>
+            <nav class="main-nav" id="main-nav">
+                <ul>
+                    <li><a href="index.html" class="active">الرئيسية</a></li>
+                    <li><a href="about.html">السيارات والتأجير</a></li>
+                    <li><a href="contact.html">احجز تجربة أو إيجار</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section class="hero">
+            <div class="container hero-box">
+                <span class="hero-badge">🔥 الحلة - حي الحسين | فحص مضمون 100% وكلاوات 0%</span>
+                <h1>تحب صوت الإكزوز أكثر من صوت المنبه الصبح؟ مكانك يمنا!</h1>
+                <p>أهلاً بيك في <strong>معرض بابل موتورز (Babil Motors)</strong> بالحلة. هنا الوحوش الحقيقية: <strong>بوغاتي، بورش، كامارو، هيلكات، كورفيت، موستانج، وكامري TRD</strong> — كل سيارة صورتها حقيقية ومطابقة لمواصفاتها! وإذا جيبك فارغ مثل جيب الطالب قبل الراتب وتريد تطلع حبيبتك وتتهنبل شوية، أجرها بالساعة أو اليوم... بس <strong>البانزين عليك!</strong></p>
+                <div class="hero-actions">
+                    <a href="about.html" class="btn-primary">شوف الوحوش والإيجارات</a>
+                    <a href="#hangout-calc" class="btn-outline">احسب كلفة طلعة الهنبلة</a>
+                </div>
+
+                <div class="stats-bar">
+                    <div class="stat-item">
+                        <span class="stat-num">7</span>
+                        <span class="stat-label">وحوش جاهزة للسويج</span>
+                    </div>
+                    <div class="stat-item">
+                        <span class="stat-num">0</span>
+                        <span class="stat-label">سيارة مقسومة نصين</span>
+                    </div>
+                    <div class="stat-item">
+                        <span class="stat-num">100%</span>
+                        <span class="stat-label">البانزين على المستأجر</span>
+                    </div>
+                    <div class="stat-item">
+                        <span class="stat-num">24/7</span>
+                        <span class="stat-label">هيبة بشارع 40 والجامعة</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="services">
+            <div class="container">
+                <h2>ليش تشتري أو تأجر من بابل موتورز؟</h2>
+                <p class="section-intro">لأن الصراحة راحة، وإحنا ما نبيعك «بورش» وتطلع بالصورة «كامارو» ولا نقنعك السيارة ما تشرب بانزين!</p>
+                <div class="cards-grid">
+                    <article class="card">
+                        <div class="card-icon">🔍</div>
+                        <h3>فحص كمبيوتر من الصدام للصدام</h3>
+                        <p>ننطيك السيارة مفحوصة ومضمونة 100%، مو تشتريها اليوم وثاني يوم تطلع «مقسومة نصين» ومصبوغة بوية مال شبابيك ومعدلة يم حداد بالصناعي!</p>
+                    </article>
+
+                    <article class="card">
+                        <div class="card-icon">🔥</div>
+                        <h3>وحوش أصلية وهيبة بالشارع</h3>
+                        <p>من هدرة الهيلكات والكامارو والموستانج، لحد فخامة البورش والبوغاتي والكورفيت — سيارات تخلي الجيران يباوعون من ورا البردة ويگولون «منين جاب الفلوس؟».</p>
+                    </article>
+
+                    <article class="card">
+                        <div class="card-icon">⛽</div>
+                        <h3>تريد تتهنبل وتعزم حبيبتك؟ أجرها!</h3>
+                        <p>الرصيد صفر بس تريد تطلع كشخة وتعزمها بكوفي راقي؟ أجرها ساعة أو يوم بس شرطنا الذهبي: <strong>البانزين عليك</strong>، ولا توديهه على لمبة الفارغ وتتفشل بنص الشارع!</p>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <section class="calculator-section">
+            <div class="container tools-grid">
+                <div class="calc-box">
+                    <h2>حاسبة القسط الشهري</h2>
+                    <p class="calc-subtitle">شوف جيبك يتحمل تشتري وحش لو نرجع للبايسكل والخط؟</p>
+
+                    <div class="calc-form">
+                        <div class="form-group">
+                            <label for="car-price">سعر السيارة ($ بالدولار):</label>
+                            <input type="number" id="car-price" placeholder="مثال: 45000">
+                        </div>
+                        <div class="form-group">
+                            <label for="down-payment">المقدمة اللي بجيبك ($ بالدولار):</label>
+                            <input type="number" id="down-payment" placeholder="مثال: 10000">
+                        </div>
+                        <div class="form-group">
+                            <label for="months">مدة الأقساط (كم شهر؟):</label>
+                            <input type="number" id="months" placeholder="مثال: 24">
+                        </div>
+                        <button type="button" id="calc-btn" class="btn-primary">احسب القسط الشهري</button>
+                    </div>
+
+                    <p id="calc-result" class="result-text"></p>
+                </div>
+
+                <div class="calc-box" id="hangout-calc">
+                    <h2>حاسبة طلعة الهنبلة والعزومة 😎</h2>
+                    <p class="calc-subtitle">ناوي تأجر سيارة وتطلع حبيبتك أو ربعك؟ احسب التكلفة الحقيقية قبل ما تغسل مواعين بالمطعم!</p>
+
+                    <div class="calc-form">
+                        <div class="form-group">
+                            <label for="hangout-car">اختار الوحش:</label>
+                            <select id="hangout-car">
+                                <option value="180|45">بوغاتي تشيرون ($180/ساعة + بانزين محسن)</option>
+                                <option value="95|25">بورش 911 GT3 ($95/ساعة + بانزين محسن)</option>
+                                <option value="55|22">شيفروليه كورفيت ستينغراي ($55/ساعة)</option>
+                                <option value="45|24">دودج تشالنجر هيلكات ($45/ساعة - تشرب هواي!)</option>
+                                <option value="40|20">شيفروليه كامارو ZL1 ($40/ساعة)</option>
+                                <option value="30|18">فورد موستانج GT ($30/ساعة)</option>
+                                <option value="20|8">تويوتا كامري TRD ($20/ساعة - رحيمة عالجيب)</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <label for="hangout-hours">كم ساعة ناوي تتهنبل بالشارع؟</label>
+                            <input type="number" id="hangout-hours" min="1" max="24" value="2" placeholder="مثال: 2">
+                        </div>
+                        <div class="form-group">
+                            <label for="dinner-budget">ميزانية العشاء والكوفي ($ بالدولار):</label>
+                            <input type="number" id="dinner-budget" min="0" value="35" placeholder="مثال: 35">
+                        </div>
+                        <button type="button" id="hangout-btn" class="btn-primary">احسب كلفة الهنبلة</button>
+                    </div>
+
+                    <p id="hangout-result" class="result-text"></p>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="main-footer">
+        <div class="container">
+            <p>معرض بابل موتورز - الحلة، حي الحسين، الشارع العام | هاتف: <span dir="ltr">0780 445 5660</span></p>
+            <p>جميع الحقوق محفوظة &copy; 2026 - تصميم وتطوير كرار حيدر</p>
+        </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>

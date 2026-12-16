@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>احجز تجربة أو إيجار | معرض بابل موتورز</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <header class="main-header">
+        <div class="container header-content">
+            <a href="index.html" class="logo">BABIL <span>MOTORS</span></a>
+            <button class="menu-toggle" id="menu-toggle" aria-label="فتح القائمة">☰</button>
+            <nav class="main-nav" id="main-nav">
+                <ul>
+                    <li><a href="index.html">الرئيسية</a></li>
+                    <li><a href="about.html">السيارات والتأجير</a></li>
+                    <li><a href="contact.html" class="active">احجز تجربة أو إيجار</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section class="contact-section">
+            <div class="container contact-grid">
+
+                <div class="contact-info">
+                    <span class="section-pill">📍 زرنا بالمعرض وشوف بعينك</span>
+                    <h1>تواصل ويا فريق بابل موتورز</h1>
+                    <p>عجبتك وحدة من الوحوش للشراء أو للإيجار حتى تتهنبل وتطلع حبيبتك؟ دزلنا طلبك حتى نجهزلك السويج — وبنفس الوقت جهز فلوس البانزين لأن محركاتنا مو تشتغل على هوا ولا على دعاء الوالدين!</p>
+
+                    <ul class="info-list">
+                        <li><strong>📍 العنوان:</strong> محافظة بابل - الحلة - حي الحسين - الشارع العام.</li>
+                        <li><strong>📞 رقم الهاتف:</strong> <span dir="ltr">0780 445 5660</span></li>
+                        <li><strong>⏰ أوقات الدوام:</strong> يومياً من 9:00 صباحاً لحد 10:00 بالليل.</li>
+                        <li><strong>⛽ قاعدة الإيجار الذهبية:</strong> الإيجار حسب المدة، والبانزين عليك من أول قطرة لآخر قطرة — مو ترجعها تدفع بيها بيدك!</li>
+                        <li><strong>💡 نصيحة للطلاب:</strong> إذا الميزانية على الحديدة، اختار الكامري TRD وعزمها على فلافل وعصير طبيعي والله يباركلكم!</li>
+                    </ul>
+                </div>
+
+                <div class="contact-form-box">
+                    <h2>احجز شراء، تجربة، أو إيجار هنبلة</h2>
+                    <form id="contact-form" novalidate>
+                        <div class="form-group">
+                            <label for="fullname">الاسم الكامل:</label>
+                            <input type="text" id="fullname" name="fullname" placeholder="اكتب اسمك الثلاثي يا كابتن">
+                        </div>
+
+                        <div class="form-group">
+                            <label for="email">البريد الإلكتروني:</label>
+                            <input type="email" id="email" name="email" placeholder="example@email.com">
+                        </div>
+
+                        <div class="form-group">
+                            <label for="car-select">اختار السيارة المطلوبة:</label>
+                            <select id="car-select" name="car-select">
+                                <option value="">-- اختار الوحش اللي عاجبك --</option>
+                                <option value="شيفروليه كامارو ZL1">شيفروليه كامارو ZL1</option>
+                                <option value="بورش 911 GT3">بورش 911 GT3</option>
+                                <option value="بوغاتي تشيرون">بوغاتي تشيرون</option>
+                                <option value="دودج تشالنجر SRT هيلكات">دودج تشالنجر SRT هيلكات</option>
+                                <option value="شيفروليه كورفيت ستينغراي">شيفروليه كورفيت ستينغراي</option>
+                                <option value="فورد موستانج GT">فورد موستانج GT</option>
+                                <option value="تويوتا كامري TRD سبورت">تويوتا كامري TRD سبورت</option>
+                            </select>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="request-type">نوع الطلب:</label>
+                            <select id="request-type" name="request-type">
+                                <option value="إيجار ساعة للهنبلة والعزومة">إيجار ساعة للهنبلة والعزومة (البانزين عليك)</option>
+                                <option value="إيجار يوم كامل">إيجار يوم كامل (البانزين عليك)</option>
+                                <option value="إيجار أسبوع">إيجار أسبوع</option>
+                                <option value="شراء كاش (ما شاء الله)">شراء كاش (ما شاء الله)</option>
+                                <option value="شراء بالأقساط">شراء بالأقساط</option>
+                            </select>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="message">تفاصيل إضافية:</label>
+                            <textarea id="message" name="message" rows="4" placeholder="گوللنا شوكت تجي، أو إذا تريد نطفي صوت الإكزوز حتى لا تسمعك والدتك..."></textarea>
+                        </div>
+
+                        <div class="form-group checkbox-group">
+                            <label class="checkbox-label">
+                                <input type="checkbox" id="fuel-pledge">
+                                <span>أتعهد بكامل قواي العقلية إن <strong>البانزين عليه</strong> وما أرجع السيارة على لمبة الفارغ!</span>
+                            </label>
+                        </div>
+
+                        <button type="submit" class="btn-primary btn-full">إرسال الطلب وحجز السويج</button>
+                        <p id="form-feedback" class="feedback-text"></p>
+                    </form>
+                </div>
+
+            </div>
+        </section>
+    </main>
+
+    <footer class="main-footer">
+        <div class="container">
+            <p>معرض بابل موتورز - الحلة، حي الحسين، الشارع العام | هاتف: <span dir="ltr">0780 445 5660</span></p>
+            <p>جميع الحقوق محفوظة &copy; 2026 - تصميم وتطوير كرار حيدر</p>
+        </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>

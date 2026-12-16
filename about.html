@@ -1,0 +1,303 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>السيارات والتأجير | معرض بابل موتورز</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <header class="main-header">
+        <div class="container header-content">
+            <a href="index.html" class="logo">BABIL <span>MOTORS</span></a>
+            <button class="menu-toggle" id="menu-toggle" aria-label="فتح القائمة">☰</button>
+            <nav class="main-nav" id="main-nav">
+                <ul>
+                    <li><a href="index.html">الرئيسية</a></li>
+                    <li><a href="about.html" class="active">السيارات والتأجير</a></li>
+                    <li><a href="contact.html">احجز تجربة أو إيجار</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section class="about-section">
+            <div class="container about-grid">
+                <div class="about-text">
+                    <span class="section-pill">🏁 صالة العرض الرسمية - الحلة</span>
+                    <h1>منو إحنا وشعدنا بالمعرض؟</h1>
+                    <p>تأسس <strong>معرض بابل موتورز</strong> في الحلة ليكون الوجهة الأولى لعشاق السرعة والسيارات الرياضية النظيفة. إحنا نؤمن إن السيارة مو مجرد وسيلة نقل توديك للجامعة أو الدوام، السيارة هيبة وونسة وصوت محرك يعدل المزاج أكثر من استكان الجاي المهيل!</p>
+                    <p>واللي ما عنده فلوس يشتري كاش أو أقساط، لا يزعل ولا يشيل هم! فتحنا قسم <strong>التأجير السريع للونسة والمناسبات</strong> (بالساعة، باليوم، أو بالأسبوع) حتى تكدر تطلع حبيبتك وتتهنبل براحتك — بس شرطنا الأول والأخير: <strong>البانزين عليك</strong> لأن التانكي يشرب أسرع من العطشان بشهر تموز!</p>
+                </div>
+                <div class="about-image">
+                    <img src="images/bugatti.jpg" alt="سيارة بوغاتي تشيرون رياضية فائقة">
+                </div>
+            </div>
+        </section>
+
+        <section class="showcase-section">
+            <div class="container">
+                <h2>بطاقات الوحوش (كل صورة مطابقة 100% لاسمها ومواصفاتها!)</h2>
+                <p class="section-intro">فلتر حسب ميزانيتك وحالتك المادية التعيسة واختار الوحش اللي يلوك الك:</p>
+
+                <div class="filter-bar" role="group" aria-label="تصنيف السيارات">
+                    <button class="filter-btn active" data-filter="all">الكل (7 سيارات)</button>
+                    <button class="filter-btn" data-filter="muscle">وحوش أمريكية 🇺🇸</button>
+                    <button class="filter-btn" data-filter="supercar">سوبركارز أوروبية 🇪🇺</button>
+                    <button class="filter-btn" data-filter="budget">رحيمة عالجيب 💸</button>
+                </div>
+
+                <!-- 1. Chevrolet Camaro ZL1 -->
+                <article class="car-showcase-card" data-category="muscle">
+                    <div class="car-side car-right">
+                        <span class="car-badge badge-gold">وحش أمريكي أصيل</span>
+                        <h3>شيفروليه كامارو ZL1</h3>
+                        <p><strong>المحرك:</strong> 6.2L V8 سوبرتشارجر — 650 حصان</p>
+                        <p><strong>التسارع (0-100):</strong> 3.5 ثانية (أسرع من ردة فعل أبوك من يسمع طارئ بالبيت)</p>
+                        <p><strong>سوالف الهنبلة والبانزين:</strong> صفرة ومخططة مثل بامبلبي، من تفوت بيها بشارع 40 الكل يصورون سناب! بس إذا ناوي تعزم حبيبتك على عشاء، احسب حساب البانزين قبل الكباب لا تظل تغسل مواعين بالمطعم!</p>
+                    </div>
+                    <div class="car-center">
+                        <img src="images/camaro.jpg" alt="سيارة شيفروليه كامارو ZL1 صفراء رياضية">
+                    </div>
+                    <div class="car-side car-left">
+                        <div class="price-tag">سعر البيع: $69,000</div>
+                        <p><strong>إيجار ساعة:</strong> $40 (البانزين عليك)</p>
+                        <p><strong>إيجار يوم:</strong> $165 | <strong>أسبوع:</strong> $920</p>
+                        <p class="warning-note"><strong>تحذير المعرض:</strong> لا تدوس بانزين باللوفة كدام حبيبتك وتسوي روحك سائق فورمولا، الإطارات غالية والكرامة أغلى!</p>
+                        <a href="contact.html?car=شيفروليه كامارو ZL1" class="btn-card">احجز الكامارو هسه</a>
+                    </div>
+                </article>
+
+                <!-- 2. Porsche 911 GT3 -->
+                <article class="car-showcase-card" data-category="supercar">
+                    <div class="car-side car-right">
+                        <span class="car-badge badge-red">أيقونة ألمانية</span>
+                        <h3>بورش 911 GT3</h3>
+                        <p><strong>المحرك:</strong> 4.0L بوكسر 6 سلندر — 502 حصان</p>
+                        <p><strong>التسارع (0-100):</strong> 3.4 ثانية | سرعة قصوى 318 كم/س</p>
+                        <p><strong>سوالف الهنبلة والبانزين:</strong> تريد تعزم حبيبتك بكوفي راقي وتتهنبل كدامها؟ أجرها ساعتين بس دير بالك تگللها إيجار! ومن توصل لمحطة البانزين نزلها تشتري موكا حتى لا تشوف العداد مال البانزين يطير!</p>
+                    </div>
+                    <div class="car-center">
+                        <img src="images/porsche.jpg" alt="سيارة بورش 911 GT3 حمراء رياضية">
+                    </div>
+                    <div class="car-side car-left">
+                        <div class="price-tag">سعر البيع: $185,000</div>
+                        <p><strong>إيجار ساعة:</strong> $95 (البانزين محسن عليك)</p>
+                        <p><strong>إيجار يوم:</strong> $390 | <strong>أسبوع:</strong> $2,150</p>
+                        <p class="warning-note"><strong>تحذير المعرض:</strong> السيارة ناصية كلش، يعني أي طسة بالحلة ممكن تكلفك راتبك مال سنة!</p>
+                        <a href="contact.html?car=بورش 911 GT3" class="btn-card">احجز البورش هسه</a>
+                    </div>
+                </article>
+
+                <!-- 3. Bugatti Chiron -->
+                <article class="car-showcase-card" data-category="supercar">
+                    <div class="car-side car-right">
+                        <span class="car-badge badge-blue">ملك السوبركارز 👑</span>
+                        <h3>بوغاتي تشيرون (Bugatti Chiron)</h3>
+                        <p><strong>المحرك:</strong> 8.0L W16 رباعي التيربو — 1500 حصان</p>
+                        <p><strong>التسارع (0-100):</strong> 2.4 ثانية (تغمض عينك تلگه روحك ببغداد!)</p>
+                        <p><strong>سوالف الهنبلة والبانزين:</strong> سعرها تشتري بيه شارع كامل بالحلة و3 مطاعم كص! إذا أجرتها ساعة حتى تتهنبل وتطلع حبيبتك، لا تدوس قوي لأن التانكي يخلص قبل ما تخلص أغنية كاظم الساهر — والبانزين عليك طبعاً!</p>
+                    </div>
+                    <div class="car-center">
+                        <img src="images/bugatti.jpg" alt="سيارة بوغاتي تشيرون رياضية فائقة">
+                    </div>
+                    <div class="car-side car-left">
+                        <div class="price-tag">سعر البيع: $3,200,000</div>
+                        <p><strong>إيجار ساعة:</strong> $180 (للتصوير والزفة فقط!)</p>
+                        <p><strong>إيجار يوم:</strong> $1,200 | <strong>أسبوع:</strong> تبيع بيتكم أحسن</p>
+                        <p class="warning-note"><strong>تحذير المعرض:</strong> إذا ما عندك فلوس، باوع عالصورة وامسح دمعتك بكينكس!</p>
+                        <a href="contact.html?car=بوغاتي تشيرون" class="btn-card">احجز البوغاتي هسه</a>
+                    </div>
+                </article>
+
+                <!-- 4. Dodge Challenger SRT Hellcat -->
+                <article class="car-showcase-card" data-category="muscle">
+                    <div class="car-side car-right">
+                        <span class="car-badge badge-red">صاحب محطة البانزين ⛽</span>
+                        <h3>دودج تشالنجر SRT هيلكات</h3>
+                        <p><strong>المحرك:</strong> 6.2L HEMI V8 سوبرتشارجر — 717 حصان</p>
+                        <p><strong>التسارع (0-100):</strong> 3.6 ثانية | صوت سوبرتشارجر يصحي الفريج</p>
+                        <p><strong>سوالف الهنبلة والبانزين:</strong> من تشغلها بالفرع أمك تنزل تركض عبالها صارت هزة أرضية! تفيد للهنبلة، بس إذا رايح تجيب حبيبتك من الجامعة، وگف بعيد عن المحطة لأن أبو المحطة راح يحضنك ويكلك «نورت يا زبوني الدائم»!</p>
+                    </div>
+                    <div class="car-center">
+                        <img src="images/challenger.jpg" alt="سيارة دودج تشالنجر SRT هيلكات سوداء رياضية">
+                    </div>
+                    <div class="car-side car-left">
+                        <div class="price-tag">سعر البيع: $72,000</div>
+                        <p><strong>إيجار ساعة:</strong> $45 (البانزين عليك)</p>
+                        <p><strong>إيجار يوم:</strong> $180 | <strong>أسبوع:</strong> $990</p>
+                        <p class="warning-note"><strong>تحذير المعرض:</strong> إذا دزيتها لأهلك بالواتساب وكالتلك «الله يرزقك»، يعني حتى هي ما مصدكة راح تشتريها!</p>
+                        <a href="contact.html?car=دودج تشالنجر SRT هيلكات" class="btn-card">احجز الهيلكات هسه</a>
+                    </div>
+                </article>
+
+                <!-- 5. Chevrolet Corvette Stingray -->
+                <article class="car-showcase-card" data-category="muscle">
+                    <div class="car-side car-right">
+                        <span class="car-badge badge-blue">مقعدين للخصوصية فقط 😉</span>
+                        <h3>شيفروليه كورفيت ستينغراي</h3>
+                        <p><strong>المحرك:</strong> 6.2L V8 — 460 حصان</p>
+                        <p><strong>التسارع (0-100):</strong> 3.7 ثانية | تصميم يشبه السوبركارز الأوروبية</p>
+                        <p><strong>سوالف الهنبلة والبانزين:</strong> مقعدين فقط — يعني مثالية الك ولحبيبتك، والخبر الحلو ما تكدر تصعد وياك صاحباتها ولا أخوك الصغير! بس شرطنا ثابت: البانزين عليك، ومو تجيبلها بنزين عادي وتخليها تكح!</p>
+                    </div>
+                    <div class="car-center">
+                        <img src="https://images.unsplash.com/photo-1552519507-da3b142c6e3d?auto=format&fit=crop&w=800&q=80" alt="سيارة شيفروليه كورفيت ستينغراي زرقاء">
+                    </div>
+                    <div class="car-side car-left">
+                        <div class="price-tag">سعر البيع: $64,000</div>
+                        <p><strong>إيجار ساعة:</strong> $55 (البانزين عليك)</p>
+                        <p><strong>إيجار يوم:</strong> $220 | <strong>أسبوع:</strong> $1,250</p>
+                        <p class="warning-note"><strong>تحذير المعرض:</strong> لونها الأزرق يخطف الأنظار، يعني إذا طالع بدون علم أهلك راح تنكشف خلال 10 دقائق!</p>
+                        <a href="contact.html?car=شيفروليه كورفيت ستينغراي" class="btn-card">احجز الكورفيت هسه</a>
+                    </div>
+                </article>
+
+                <!-- 6. Ford Mustang GT -->
+                <article class="car-showcase-card" data-category="muscle">
+                    <div class="car-side car-right">
+                        <span class="car-badge badge-gold">كشخة الشباب الأولى</span>
+                        <h3>فورد موستانج GT</h3>
+                        <p><strong>المحرك:</strong> 5.0L Coyote V8 — 450 حصان</p>
+                        <p><strong>التسارع (0-100):</strong> 4.2 ثانية | يرادلك تقطع النركيلة والكافيهات 6 أشهر</p>
+                        <p><strong>سوالف الهنبلة والبانزين:</strong> شكلها يگول «أنا كشخة»، وصوتها يگول «دير بالك مني». ممتازة تطلع بيها بعزومة أو سهرة ويا الربع، بس رجعها وبانزينها متروس حتى لا نتعارك بالمعرض!</p>
+                    </div>
+                    <div class="car-center">
+                        <img src="https://images.unsplash.com/photo-1584345604476-8ec5e12e42dd?auto=format&fit=crop&w=800&q=80" alt="سيارة فورد موستانج GT حمراء">
+                    </div>
+                    <div class="car-side car-left">
+                        <div class="price-tag">سعر البيع: $36,000</div>
+                        <p><strong>إيجار ساعة:</strong> $30 (البانزين عليك)</p>
+                        <p><strong>إيجار يوم:</strong> $125 | <strong>أسبوع:</strong> $700</p>
+                        <p class="warning-note"><strong>تحذير المعرض:</strong> لا تسوي روحك فين ديزل باللوفة وتطب بالرصيف وتروح الهنبلة كلها بفيديو تيك توك!</p>
+                        <a href="contact.html?car=فورد موستانج GT" class="btn-card">احجز الموستانج هسه</a>
+                    </div>
+                </article>
+
+                <!-- 7. Toyota Camry TRD -->
+                <article class="car-showcase-card" data-category="budget">
+                    <div class="car-side car-right">
+                        <span class="car-badge badge-green">صديقة جيب الطالب 💚</span>
+                        <h3>تويوتا كامري TRD سبورت</h3>
+                        <p><strong>المحرك:</strong> 3.5L V6 — 301 حصان</p>
+                        <p><strong>التسارع (0-100):</strong> 5.6 ثانية | اقتصادية وتتحمل شوارعنا البطلة</p>
+                        <p><strong>سوالف الهنبلة والبانزين:</strong> أرحم وحدة على جيبك! شكلها رياضي وتگدر تطلع بيها حبيبتك وتعزمها على شاورما وعصير رمان ويبقالك فلوس بانزين وترجع للبيت رافع راسك بدون ما تداين من صاحبك!</p>
+                    </div>
+                    <div class="car-center">
+                        <img src="https://images.unsplash.com/photo-1621007947382-bb3c3994e3fb?auto=format&fit=crop&w=800&q=80" alt="سيارة تويوتا كامري TRD رياضية">
+                    </div>
+                    <div class="car-side car-left">
+                        <div class="price-tag">سعر البيع: $26,500</div>
+                        <p><strong>إيجار ساعة:</strong> $20 (البانزين عليك)</p>
+                        <p><strong>إيجار يوم:</strong> $75 | <strong>أسبوع:</strong> $420</p>
+                        <p class="warning-note"><strong>تحذير المعرض:</strong> حتى لو مخلص الميزانية من يوم 10 بالشهر، هاي السيارة الوحيدة اللي ما تخليك تتندم!</p>
+                        <a href="contact.html?car=تويوتا كامري TRD سبورت" class="btn-card">احجز الكامري هسه</a>
+                    </div>
+                </article>
+
+            </div>
+        </section>
+
+        <section class="schedule-section">
+            <div class="container">
+                <h2>جدول مقارنة سريع (بيع وإيجار ساعة / يوم / أسبوع)</h2>
+                <p>الأسعار تقريبية — والقاعدة الذهبية بكل حالات الإيجار: البانزين عليك من أول لتر لآخر قطرة!</p>
+
+                <div class="table-wrapper">
+                    <table class="schedule-table">
+                        <thead>
+                            <tr>
+                                <th>السيارة</th>
+                                <th>القوة</th>
+                                <th>سعر البيع</th>
+                                <th>إيجار ساعة</th>
+                                <th>إيجار يوم</th>
+                                <th>إيجار أسبوع</th>
+                                <th>مستوى الهنبلة والبانزين</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td><strong>بوغاتي تشيرون</strong></td>
+                                <td>1500 حصان</td>
+                                <td>$3,200,000</td>
+                                <td>$180</td>
+                                <td>$1,200</td>
+                                <td>تبيع بيتكم</td>
+                                <td>تشرب تانكر بانزين ⛽🔥</td>
+                            </tr>
+                            <tr>
+                                <td><strong>بورش 911 GT3</strong></td>
+                                <td>502 حصان</td>
+                                <td>$185,000</td>
+                                <td>$95</td>
+                                <td>$390</td>
+                                <td>$2,150</td>
+                                <td>هيبة كافيهات VIP 🕶️</td>
+                            </tr>
+                            <tr>
+                                <td><strong>دودج تشالنجر هيلكات</strong></td>
+                                <td>717 حصان</td>
+                                <td>$72,000</td>
+                                <td>$45</td>
+                                <td>$180</td>
+                                <td>$990</td>
+                                <td>صديقة أبو المحطة 😅</td>
+                            </tr>
+                            <tr>
+                                <td><strong>شيفروليه كامارو ZL1</strong></td>
+                                <td>650 حصان</td>
+                                <td>$69,000</td>
+                                <td>$40</td>
+                                <td>$165</td>
+                                <td>$920</td>
+                                <td>نجمة السنابات 📸</td>
+                            </tr>
+                            <tr>
+                                <td><strong>شيفروليه كورفيت</strong></td>
+                                <td>460 حصان</td>
+                                <td>$64,000</td>
+                                <td>$55</td>
+                                <td>$220</td>
+                                <td>$1,250</td>
+                                <td>مقعدين للعزايم الخاصة 😉</td>
+                            </tr>
+                            <tr>
+                                <td><strong>فورد موستانج GT</strong></td>
+                                <td>450 حصان</td>
+                                <td>$36,000</td>
+                                <td>$30</td>
+                                <td>$125</td>
+                                <td>$700</td>
+                                <td>دير بالك باللوفات ⚠️</td>
+                            </tr>
+                            <tr>
+                                <td><strong>تويوتا كامري TRD</strong></td>
+                                <td>301 حصان</td>
+                                <td>$26,500</td>
+                                <td>$20</td>
+                                <td>$75</td>
+                                <td>$420</td>
+                                <td>رحيمة عالجيب والطالب 💚</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="main-footer">
+        <div class="container">
+            <p>معرض بابل موتورز - الحلة، حي الحسين، الشارع العام | هاتف: <span dir="ltr">0780 445 5660</span></p>
+            <p>جميع الحقوق محفوظة &copy; 2026 - تصميم وتطوير كرار حيدر</p>
+        </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
